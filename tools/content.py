@@ -10,6 +10,8 @@ CONTACT = {
     "instagram": "@dr.zamullo",
     "instagram_href": "https://www.instagram.com/dr.zamullo/",
     "location": "Rīga",
+    # WhatsApp chat link: international number without "+" or spaces
+    "whatsapp_href": "https://wa.me/37127138631",
 }
 
 LANGS = ["lv", "en", "ru", "de"]  # first one is served from the site root
