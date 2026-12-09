@@ -15,7 +15,6 @@ CONTACT = {
     "clinic_address": "Bruņinieku iela 45 k-2, Rīga, LV-1011",
     "clinic_href": "https://www.stomat.lv/",
     "clinic_site": "stomat.lv",
-    "clinic_map": "https://www.google.com/maps/search/?api=1&query=Bru%C5%86inieku+iela+45+k-2%2C+R%C4%ABga%2C+LV-1011",
     # WhatsApp chat link: international number without "+" or spaces
     "whatsapp_href": "https://wa.me/37127138631",
 }

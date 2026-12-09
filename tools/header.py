@@ -53,10 +53,10 @@ def social(lang, cls="social"):
 
 
 CLINIC_UI = {
-    "lv": {"label": "Kur pieņemu pacientus", "kind": "Klīnika", "map": "Karte"},
-    "en": {"label": "Where I see patients", "kind": "Clinic", "map": "Map"},
-    "ru": {"label": "Где я принимаю", "kind": "Клиника", "map": "Карта"},
-    "de": {"label": "Wo ich behandle", "kind": "Klinik", "map": "Karte"},
+    "lv": {"label": "Kur pieņemu pacientus", "kind": "Klīnika"},
+    "en": {"label": "Where I see patients", "kind": "Clinic"},
+    "ru": {"label": "Где я принимаю", "kind": "Клиника"},
+    "de": {"label": "Wo ich behandle", "kind": "Klinik"},
 }
 
 
@@ -66,8 +66,7 @@ def clinic_row(lang):
     value = (
         f'<span class="clinic"><span class="clinic__name">{e(ui["kind"])} {e(c["clinic"])}</span>'
         f'<span class="clinic__addr">{e(c["clinic_address"])}</span>'
-        f'<span class="clinic__links"><a href="{e(c["clinic_href"])}" target="_blank" rel="noopener">{e(c["clinic_site"])}</a>'
-        f' · <a href="{e(c["clinic_map"])}" target="_blank" rel="noopener">{e(ui["map"])}</a></span></span>'
+        f'<span class="clinic__links"><a href="{e(c["clinic_href"])}" target="_blank" rel="noopener">{e(c["clinic_site"])}</a></span></span>'
     )
     return (ui["label"], value)
 
