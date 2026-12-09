@@ -87,18 +87,30 @@ p { margin: 0 0 1em; }
   .dd--menu .dd__panel { left: 16px; right: 16px; top: calc(72px + 6px); min-width: 0; }
 }
 
-/* Instagram + WhatsApp icons */
-.social { display: flex; gap: 4px; }
+/* Instagram + WhatsApp brand icons */
+.social { display: flex; align-items: center; gap: 10px; }
 .social__link {
-  display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px;
-  border-radius: 50%; color: var(--ink); transition: background .15s, color .15s;
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 34px; height: 34px; color: #fff; transition: transform .15s, filter .15s;
 }
 .social__link svg { width: 21px; height: 21px; }
-.social__link:hover { background: var(--bg-alt); color: var(--accent); }
+.social__link--ig {
+  border-radius: 9px;
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+.social__link--wa { border-radius: 50%; background: #25d366; }
+.social__link--wa svg { width: 22px; height: 22px; }
+.social__link:hover { color: #fff; transform: translateY(-1px); filter: brightness(1.06); }
 .social__link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.social--hdr { margin-right: 4px; }
-.dd--menu .dd__panel .social__link { padding: 0; gap: 0; width: 44px; height: 44px; border-radius: 50%; }
-.social--menu { display: none; border-top: 1px solid var(--line); margin-top: 8px; padding: 10px 6px 2px; }
+.social--hdr { margin-right: 6px; }
+.dd--menu .dd__panel .social__link { padding: 0; gap: 0; width: 40px; height: 40px; color: #fff; }
+.dd--menu .dd__panel .social__link--ig { border-radius: 10px; }
+.dd--menu .dd__panel .social__link--wa { border-radius: 50%; }
+.social--menu { display: none; gap: 12px; border-top: 1px solid var(--line); margin-top: 8px; padding: 12px 6px 4px; }
+.social--contact { gap: 12px; }
+.social--contact .social__link { width: 40px; height: 40px; }
+.social--contact .social__link--ig { border-radius: 10px; }
+.social--contact svg { width: 24px; height: 24px; }
 @media (max-width: 640px) {
   .social--hdr { display: none; }
   .social--menu { display: flex; }

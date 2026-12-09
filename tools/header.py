@@ -10,13 +10,13 @@ from content import CONTACT
 
 LANG_NAMES = {"lv": "Latviešu", "en": "English", "ru": "Русский", "de": "Deutsch"}
 UI = {
-    "lv": {"menu": "Izvēlne", "lang": "Valoda", "wa_cta": "Rakstīt ziņu",
+    "lv": {"menu": "Izvēlne", "lang": "Valoda", "wa_cta": "Rakstīt ziņu", "social_label": "Rakstiet man",
            "wa_text": "Labdien! Vēlos pieteikties konsultācijai."},
-    "en": {"menu": "Menu", "lang": "Language", "wa_cta": "Send a message",
+    "en": {"menu": "Menu", "lang": "Language", "wa_cta": "Send a message", "social_label": "Message me",
            "wa_text": "Hello! I would like to book a consultation."},
-    "ru": {"menu": "Меню", "lang": "Язык", "wa_cta": "Написать",
+    "ru": {"menu": "Меню", "lang": "Язык", "wa_cta": "Написать", "social_label": "Напишите мне",
            "wa_text": "Здравствуйте! Хочу записаться на консультацию."},
-    "de": {"menu": "Menü", "lang": "Sprache", "wa_cta": "Nachricht schreiben",
+    "de": {"menu": "Menü", "lang": "Sprache", "wa_cta": "Nachricht schreiben", "social_label": "Schreiben Sie mir",
            "wa_text": "Guten Tag! Ich möchte einen Beratungstermin vereinbaren."},
 }
 
@@ -44,17 +44,17 @@ def social(lang, cls="social"):
     """Instagram + WhatsApp icon links."""
     return (
         f'<div class="{cls}">'
-        f'<a class="social__link" href="{e(CONTACT["instagram_href"])}" target="_blank" rel="noopener" '
+        f'<a class="social__link social__link--ig" href="{e(CONTACT["instagram_href"])}" target="_blank" rel="noopener" '
         f'aria-label="Instagram {e(CONTACT["instagram"])}" title="Instagram">{ICON_INSTAGRAM}</a>'
-        f'<a class="social__link" href="{e(whatsapp_href(lang))}" target="_blank" rel="noopener" '
+        f'<a class="social__link social__link--wa" href="{e(whatsapp_href(lang))}" target="_blank" rel="noopener" '
         f'aria-label="WhatsApp" title="WhatsApp">{ICON_WHATSAPP}</a>'
         '</div>'
     )
 
 
-def whatsapp_row(lang):
-    """(label, value html) for the contact list."""
-    return ("WhatsApp", f'<a href="{e(whatsapp_href(lang))}" target="_blank" rel="noopener">{e(UI[lang]["wa_cta"])}</a>')
+def social_row(lang):
+    """(label, value html) for the contact list: Instagram and WhatsApp icons."""
+    return (UI[lang]["social_label"], social(lang, "social social--contact"))
 
 
 def controls(lang, lang_hrefs, sections):

@@ -9,7 +9,7 @@ from pathlib import Path
 
 from content import CONTACT, LANGS, T
 from content_v2 import EQUIPMENT, V2
-from header import controls, whatsapp_row
+from header import controls, social_row
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "v2"
@@ -59,9 +59,8 @@ def render(lang):
         f"<li><span>{e(k)}</span><span>{val}</span></li>"
         for k, val in [
             (lab[0], f'<a href="{e(c["phone_href"])}">{e(c["phone"])}</a>'),
-            whatsapp_row(lang),
             (lab[1], f'<a href="{e(c["email_href"])}">{e(c["email"])}</a>'),
-            (lab[2], f'<a href="{e(c["instagram_href"])}" target="_blank" rel="noopener">{e(c["instagram"])}</a>'),
+            social_row(lang),
             (lab[3], e(c["location"])),
         ]
     )

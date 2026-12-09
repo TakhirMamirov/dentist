@@ -13,7 +13,7 @@ from pathlib import Path
 
 from content import CONTACT, LANGS, T
 from content_v2 import EQUIPMENT, V2
-from header import controls, whatsapp_row
+from header import controls, social_row
 
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
@@ -79,9 +79,8 @@ def render(lang):
     labels = t["contact_labels"]
     contact_rows = [
         (labels[0], f'<a href="{e(c["phone_href"])}">{e(c["phone"])}</a>'),
-        whatsapp_row(lang),
         (labels[1], f'<a href="{e(c["email_href"])}">{e(c["email"])}</a>'),
-        (labels[2], f'<a href="{e(c["instagram_href"])}" target="_blank" rel="noopener">{e(c["instagram"])}</a>'),
+        social_row(lang),
         (labels[3], e(c["location"])),
     ]
     contact_list = "".join(
