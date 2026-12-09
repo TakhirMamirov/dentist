@@ -58,7 +58,7 @@ def render(lang):
         f'<div class="step"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["steps"]
     )
     gallery = "".join(
-        photo(prefix, f"gallery-{i}", "square", t["ph_photo"], f"Jūlija Zamullo — {t['role']}")
+        photo(prefix, f"gallery-{i}", "square", t["ph_photo"], f"Dr. Jūlija Zamullo — {t['role']}")
         for i in range(1, GALLERY_COUNT + 1)
     )
     c = CONTACT
@@ -73,7 +73,7 @@ def render(lang):
         f'<li><span class="contact__label">{e(k)}</span><span class="contact__value">{v}</span></li>'
         for k, v in contact_rows
     )
-    alt_main = f"Jūlija Zamullo — {t['role']}"
+    alt_main = f"Dr. Jūlija Zamullo — {t['role']}"
 
     return f"""<!DOCTYPE html>
 <html lang="{lang}">

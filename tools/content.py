@@ -18,13 +18,13 @@ T = {}
 
 T["en"] = {
     "title": "Dr. Jūlija Zamullo — Dentist",
-    "description": "Jūlija Zamullo, dentist with 10+ years of experience: comprehensive treatment, functional tooth restoration, microscope-assisted treatment and aesthetic veneers.",
+    "description": "Dr. Jūlija Zamullo, dentist with 10+ years of experience: comprehensive treatment, functional tooth restoration, microscope-assisted treatment and aesthetic veneers.",
     "skip": "Skip to content",
     "role": "Dentist",
     "nav": ["About", "Services", "Approach", "Contact"],
     "hero_eyebrow": "Dentist · 10+ years of experience",
     "hero_title": "Careful dentistry, built to last.",
-    "hero_lead": "I'm Jūlija Zamullo. I treat every patient with the full picture of their oral health in mind, and restore teeth so they look natural and work properly for years.",
+    "hero_lead": "I'm Dr. Jūlija Zamullo. I treat every patient with the full picture of their oral health in mind, and restore teeth so they look natural and work properly for years.",
     "cta_book": "Book a consultation",
     "cta_services": "View services",
     "fact_label": "years of clinical practice",
@@ -64,18 +64,18 @@ T["en"] = {
     "contact_title": "Book a consultation",
     "contact_lead": "Get in touch to arrange an appointment or ask a question.",
     "contact_labels": ["Phone", "Email", "Instagram", "Location"],
-    "footer": "© 2026 Jūlija Zamullo. All rights reserved.",
+    "footer": "© 2026 Dr. Jūlija Zamullo. All rights reserved.",
 }
 
 T["lv"] = {
     "title": "Dr. Jūlija Zamullo — zobārste",
-    "description": "Jūlija Zamullo, zobārste ar vairāk nekā 10 gadu pieredzi: kompleksa ārstēšana, funkcionāla zobu restaurācija, ārstēšana ar mikroskopu un estētiskie venīri.",
+    "description": "Dr. Jūlija Zamullo, zobārste ar vairāk nekā 10 gadu pieredzi: kompleksa ārstēšana, funkcionāla zobu restaurācija, ārstēšana ar mikroskopu un estētiskie venīri.",
     "skip": "Pāriet uz saturu",
     "role": "Zobārste",
     "nav": ["Par mani", "Pakalpojumi", "Pieeja", "Kontakti"],
     "hero_eyebrow": "Zobārste · 10+ gadu pieredze",
     "hero_title": "Rūpīga zobārstniecība ar ilgstošu rezultātu.",
-    "hero_lead": "Esmu Jūlija Zamullo. Katru pacientu ārstēju, redzot pilnu mutes veselības ainu, un atjaunoju zobus tā, lai tie izskatītos dabiski un kalpotu ilgus gadus.",
+    "hero_lead": "Esmu Dr. Jūlija Zamullo. Katru pacientu ārstēju, redzot pilnu mutes veselības ainu, un atjaunoju zobus tā, lai tie izskatītos dabiski un kalpotu ilgus gadus.",
     "cta_book": "Pieteikties konsultācijai",
     "cta_services": "Pakalpojumi",
     "fact_label": "gadu klīniskās prakses",
@@ -115,12 +115,12 @@ T["lv"] = {
     "contact_title": "Piesakieties konsultācijai",
     "contact_lead": "Sazinieties, lai vienotos par vizīti vai uzdotu jautājumu.",
     "contact_labels": ["Tālrunis", "E-pasts", "Instagram", "Atrašanās vieta"],
-    "footer": "© 2026 Jūlija Zamullo. Visas tiesības aizsargātas.",
+    "footer": "© 2026 Dr. Jūlija Zamullo. Visas tiesības aizsargātas.",
 }
 
 T["ru"] = {
     "title": "Dr. Jūlija Zamullo — врач-стоматолог",
-    "description": "Jūlija Zamullo, врач-стоматолог с опытом более 10 лет: комплексное лечение, функциональная реставрация зубов, лечение под микроскопом и эстетические виниры.",
+    "description": "Dr. Jūlija Zamullo, врач-стоматолог с опытом более 10 лет: комплексное лечение, функциональная реставрация зубов, лечение под микроскопом и эстетические виниры.",
     "skip": "Перейти к содержанию",
     "role": "Врач-стоматолог",
     "nav": ["Обо мне", "Услуги", "Подход", "Контакты"],
@@ -166,18 +166,18 @@ T["ru"] = {
     "contact_title": "Запишитесь на консультацию",
     "contact_lead": "Свяжитесь со мной, чтобы договориться о визите или задать вопрос.",
     "contact_labels": ["Телефон", "Эл. почта", "Instagram", "Местоположение"],
-    "footer": "© 2026 Jūlija Zamullo. Все права защищены.",
+    "footer": "© 2026 Dr. Jūlija Zamullo. Все права защищены.",
 }
 
 T["de"] = {
     "title": "Dr. Jūlija Zamullo — Zahnärztin",
-    "description": "Jūlija Zamullo, Zahnärztin mit über 10 Jahren Erfahrung: umfassende Behandlung, funktionelle Zahnrestauration, mikroskopgestützte Behandlung und ästhetische Veneers.",
+    "description": "Dr. Jūlija Zamullo, Zahnärztin mit über 10 Jahren Erfahrung: umfassende Behandlung, funktionelle Zahnrestauration, mikroskopgestützte Behandlung und ästhetische Veneers.",
     "skip": "Zum Inhalt springen",
     "role": "Zahnärztin",
     "nav": ["Über mich", "Leistungen", "Ansatz", "Kontakt"],
     "hero_eyebrow": "Zahnärztin · über 10 Jahre Erfahrung",
     "hero_title": "Sorgfältige Zahnmedizin mit dauerhaftem Ergebnis.",
-    "hero_lead": "Ich bin Jūlija Zamullo. Ich behandle jeden Patienten mit Blick auf die gesamte Mundgesundheit und stelle Zähne so wieder her, dass sie natürlich aussehen und über Jahre gut funktionieren.",
+    "hero_lead": "Ich bin Dr. Jūlija Zamullo. Ich behandle jeden Patienten mit Blick auf die gesamte Mundgesundheit und stelle Zähne so wieder her, dass sie natürlich aussehen und über Jahre gut funktionieren.",
     "cta_book": "Beratungstermin vereinbaren",
     "cta_services": "Leistungen",
     "fact_label": "Jahre klinische Praxis",
@@ -217,5 +217,5 @@ T["de"] = {
     "contact_title": "Beratungstermin vereinbaren",
     "contact_lead": "Kontaktieren Sie mich, um einen Termin zu vereinbaren oder eine Frage zu stellen.",
     "contact_labels": ["Telefon", "E-Mail", "Instagram", "Standort"],
-    "footer": "© 2026 Jūlija Zamullo. Alle Rechte vorbehalten.",
+    "footer": "© 2026 Dr. Jūlija Zamullo. Alle Rechte vorbehalten.",
 }
