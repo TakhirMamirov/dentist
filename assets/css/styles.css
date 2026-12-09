@@ -206,6 +206,20 @@ p { margin: 0 0 1em; }
 .service__num { font-family: var(--serif); color: var(--accent); font-size: 1rem; margin-bottom: 18px; }
 .service p { color: var(--ink-soft); margin: 0; }
 
+/* Personal message */
+.quote { background: var(--accent-dark); color: #eef3f1; }
+.quote .eyebrow { color: #b9d3cd; }
+.quote__inner { max-width: 760px; }
+.quote__text { margin: 18px 0 0; padding: 0; }
+.quote__text p { margin: 0 0 1em; font-size: 1.05rem; line-height: 1.75; color: #dfe9e6; }
+.quote__text .quote__lead { font-family: var(--serif); font-size: 1.9rem; line-height: 1.25; color: #fff; margin-bottom: .8em; }
+.quote__sign { margin: 28px 0 0; font-family: var(--serif); font-size: 1.25rem; color: #fff; }
+.quote__sign::before { content: ""; display: inline-block; width: 32px; height: 1px; background: currentColor; vertical-align: middle; margin-right: 12px; opacity: .6; }
+@media (max-width: 640px) {
+  .quote__text .quote__lead { font-size: 1.5rem; }
+  .quote__text p { font-size: 1rem; }
+}
+
 /* Equipment */
 .devices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .device {

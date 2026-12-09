@@ -12,13 +12,13 @@ from html import escape as e
 from pathlib import Path
 
 from content import CONTACT, LANGS, T
-from content_v2 import EQUIPMENT, V2
+from content_v2 import EQUIPMENT, QUOTE, V2
 from header import controls, social_row
 
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
 SITE_URL = "https://zamullo.com"
-GALLERY_COUNT = 9  # 7-9: equipment (3D CT planning, microscope, treatment unit)
+GALLERY_COUNT = 12  # 7-9: equipment; 10: microscope (b/w); 11-12: Zucchelli course, Bologna 2023
 
 
 def page_dir(lang):
@@ -36,7 +36,11 @@ def photo(prefix, name, shape, label, alt):
 
 
 def render(lang):
-    t, v, q = T[lang], V2[lang], EQUIPMENT[lang]
+    t, v, q, m = T[lang], V2[lang], EQUIPMENT[lang], QUOTE[lang]
+    quote = "".join(
+        f'<p class="quote__lead">{e(p)}</p>' if k == 0 else f"<p>{e(p)}</p>"
+        for k, p in enumerate(m["paras"])
+    )
     prefix = "" if lang == LANGS[0] else "../"
     ids = ["about", "services", "approach", "contact"]
 
@@ -147,6 +151,14 @@ def render(lang):
         </div>
       </div>
       <div class="wrap"><dl class="creds">{creds}</dl></div>
+    </section>
+
+    <section class="section quote" id="message">
+      <div class="wrap quote__inner">
+        <div class="eyebrow">{e(m["label"])}</div>
+        <blockquote class="quote__text">{quote}</blockquote>
+        <p class="quote__sign">Dr. Jūlija Zamullo</p>
+      </div>
     </section>
 
     <section class="section" id="services">

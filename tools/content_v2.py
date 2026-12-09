@@ -172,3 +172,56 @@ EQUIPMENT["de"] = {
          "Die Ultraschallbehandlung von Zahn- und Wurzeloberflächen sowie Zahnfleischtaschen mit einer Polierflüssigkeit entfernt Beläge, Zahnstein und Biofilm schonend und reinigt und poliert zugleich."),
     ],
 }
+
+# Personal message (both versions). Source: her Instagram post of
+# 16 September 2026 (Russian original); other languages translated.
+# First paragraph is the opening question, shown larger.
+QUOTE = {}
+
+QUOTE["ru"] = {
+    "label": "Несколько слов от меня",
+    "paras": [
+        "Что для вас значит по-настоящему найти своё дело?",
+        "Для меня это путь, на котором постепенно понимаешь: это — моё. Стоматология вошла в мою жизнь уже больше 15 лет назад и со временем стала намного больше, чем просто профессией. Мне нравится точность и творчество, медицина и эстетика, знания и постоянное развитие. Но, если честно, самое ценное в моей работе — это люди. Вы.",
+        "Каждый из вас приходит ко мне со своей историей. И мне очень дорого ваше доверие.",
+        "Потому что доверить врачу свою улыбку — это гораздо больше, чем просто прийти на приём. Это позволить другому человеку увидеть то, что иногда хочется скрыть. Поэтому для меня так важны наши разговоры, ваши вопросы, ваши сомнения и даже ваши маленькие страхи. Мне хочется, чтобы рядом со мной вам было спокойно. Чтобы вы чувствовали: вас слышат, понимают и никуда не торопят.",
+        "И я особенно люблю тот момент, когда после долгого пути вы впервые улыбаетесь мне совершенно иначе. Не потому, что «так положено после лечения». А потому, что вам действительно нравится ваша улыбка. В этот момент я чувствую огромную благодарность за то, что именно мне вы доверили стать частью этой перемены.",
+        "Спасибо, что доверяете мне свои улыбки. Для меня это всегда очень лично.",
+    ],
+}
+
+QUOTE["en"] = {
+    "label": "A few words from me",
+    "paras": [
+        "What does it mean to you to truly find your calling?",
+        "For me, it is a path on which you gradually realise: this is mine. Dentistry came into my life more than 15 years ago and over time became much more than just a profession. I love its precision and creativity, medicine and aesthetics, knowledge and constant growth. But honestly, the most valuable part of my work is people. You.",
+        "Each of you comes to me with your own story, and your trust means a great deal to me.",
+        "Because trusting a doctor with your smile is much more than simply coming to an appointment. It means letting another person see what you sometimes want to hide. That is why our conversations matter so much to me: your questions, your doubts and even your small fears. I want you to feel at ease with me. To feel that you are heard, understood and never rushed.",
+        "And I especially love the moment when, after a long journey, you smile at me in a completely different way for the first time. Not because “that’s what you do after treatment”, but because you truly like your smile. In that moment I feel deeply grateful that you chose me to be part of this change.",
+        "Thank you for trusting me with your smiles. For me, it is always very personal.",
+    ],
+}
+
+QUOTE["lv"] = {
+    "label": "Daži vārdi no manis",
+    "paras": [
+        "Ko jums nozīmē patiesi atrast savu aicinājumu?",
+        "Man tas ir ceļš, kurā pamazām saproti: tas ir mans. Zobārstniecība ienāca manā dzīvē pirms vairāk nekā 15 gadiem un laika gaitā kļuva par daudz ko vairāk nekā tikai profesiju. Man patīk precizitāte un radošums, medicīna un estētika, zināšanas un nepārtraukta attīstība. Bet, godīgi sakot, visvērtīgākais manā darbā ir cilvēki. Jūs.",
+        "Katrs no jums atnāk pie manis ar savu stāstu, un jūsu uzticēšanās man ir ļoti dārga.",
+        "Jo uzticēt ārstam savu smaidu ir daudz vairāk nekā vienkārši atnākt uz pieņemšanu. Tas nozīmē ļaut citam cilvēkam ieraudzīt to, ko dažreiz gribas noslēpt. Tāpēc man tik svarīgas ir mūsu sarunas, jūsu jautājumi, šaubas un pat mazās bailes. Es vēlos, lai blakus man jūs justos mierīgi. Lai jūs justu, ka jūs uzklausa, saprot un nekur nesteidzina.",
+        "Un īpaši man patīk brīdis, kad pēc ilga ceļa jūs pirmo reizi man uzsmaidāt pavisam citādi. Ne tāpēc, ka „tā pienākas pēc ārstēšanas”, bet tāpēc, ka jums patiešām patīk jūsu smaids. Tajā brīdī es jūtu milzīgu pateicību, ka tieši man uzticējāt kļūt par daļu no šīs pārmaiņas.",
+        "Paldies, ka uzticat man savus smaidus. Man tas vienmēr ir ļoti personiski.",
+    ],
+}
+
+QUOTE["de"] = {
+    "label": "Ein paar Worte von mir",
+    "paras": [
+        "Was bedeutet es für Sie, wirklich seine Berufung zu finden?",
+        "Für mich ist es ein Weg, auf dem man nach und nach erkennt: Das ist meins. Die Zahnmedizin kam vor mehr als 15 Jahren in mein Leben und ist mit der Zeit viel mehr geworden als nur ein Beruf. Ich liebe die Präzision und die Kreativität, Medizin und Ästhetik, Wissen und ständige Weiterentwicklung. Doch ehrlich gesagt ist das Wertvollste an meiner Arbeit der Mensch. Sie.",
+        "Jeder von Ihnen kommt mit seiner eigenen Geschichte zu mir, und Ihr Vertrauen bedeutet mir sehr viel.",
+        "Denn einer Ärztin sein Lächeln anzuvertrauen ist viel mehr als nur ein Termin. Es heißt, einem anderen Menschen zu zeigen, was man manchmal lieber verbergen möchte. Deshalb sind mir unsere Gespräche so wichtig: Ihre Fragen, Ihre Zweifel und sogar Ihre kleinen Ängste. Ich möchte, dass Sie sich bei mir ruhig und sicher fühlen. Dass Sie spüren: Sie werden gehört, verstanden und nie gedrängt.",
+        "Besonders liebe ich den Moment, in dem Sie mich nach einem langen Weg zum ersten Mal ganz anders anlächeln. Nicht, weil man das „nach einer Behandlung eben so macht“, sondern weil Sie Ihr Lächeln wirklich mögen. In diesem Moment bin ich zutiefst dankbar, dass Sie gerade mir anvertraut haben, Teil dieser Veränderung zu sein.",
+        "Danke, dass Sie mir Ihr Lächeln anvertrauen. Für mich ist das immer etwas sehr Persönliches.",
+    ],
+}

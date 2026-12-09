@@ -8,13 +8,14 @@ from html import escape as e
 from pathlib import Path
 
 from content import CONTACT, LANGS, T
-from content_v2 import EQUIPMENT, V2
+from content_v2 import EQUIPMENT, QUOTE, V2
 from header import controls, social_row
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "v2"
-# Work-focused photos; the first one spans two columns.
-STRIP = ["gallery-8", "gallery-2", "gallery-3", "gallery-4", "gallery-7", "gallery-9", "gallery-6"]
+# Work-focused photos, two rows of five.
+STRIP = ["gallery-8", "gallery-2", "gallery-3", "gallery-10", "gallery-4",
+         "gallery-11", "gallery-7", "gallery-9", "gallery-12", "gallery-6"]
 
 
 def sub(lang):
@@ -22,7 +23,11 @@ def sub(lang):
 
 
 def render(lang):
-    t, v, q = T[lang], V2[lang], EQUIPMENT[lang]
+    t, v, q, m = T[lang], V2[lang], EQUIPMENT[lang], QUOTE[lang]
+    quote = "".join(
+        f'<p class="quote__lead">{e(p)}</p>' if k == 0 else f"<p>{e(p)}</p>"
+        for k, p in enumerate(m["paras"])
+    )
     up = "../" if lang == LANGS[0] else "../../"   # to site root (assets)
     home = "" if lang == LANGS[0] else "../"       # to v2 root
     ids = ["profile", "services", "approach", "contact"]
@@ -52,8 +57,8 @@ def render(lang):
     )
     steps = "".join(f"<div><h3>{e(h)}</h3><p>{e(p)}</p></div>" for h, p in t["steps"])
     strip = "".join(
-        f'<figure class="shot{" shot--wide" if k == 0 else ""}"><img src="{up}assets/img/photos/{n}.jpg" alt="{e(alt)}" loading="lazy"></figure>'
-        for k, n in enumerate(STRIP)
+        f'<figure class="shot"><img src="{up}assets/img/photos/{n}.jpg" alt="{e(alt)}" loading="lazy"></figure>'
+        for n in STRIP
     )
     c, lab = CONTACT, t["contact_labels"]
     contact = "".join(
@@ -117,6 +122,13 @@ def render(lang):
           </div>
           <figure class="shot"><img src="{up}assets/img/photos/about.jpg" alt="{e(alt)}" loading="lazy"></figure>
         </div>
+      </div>
+    </section>
+
+    <section class="section quote" id="message">
+      <div class="wrap split">
+        <div class="split__side"><div class="label">{e(m["label"])}</div><p class="quote__sign">Dr. Jūlija Zamullo</p></div>
+        <blockquote class="quote__text">{quote}</blockquote>
       </div>
     </section>
 
