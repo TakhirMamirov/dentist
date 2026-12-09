@@ -1,6 +1,7 @@
 {
   "routes": [
     { "route": "/tools/*", "statusCode": 404 },
+    { "route": "/.github/*", "statusCode": 404 },
     { "route": "/README.md", "statusCode": 404 },
     { "route": "/.gitignore", "statusCode": 404 }
   ],
