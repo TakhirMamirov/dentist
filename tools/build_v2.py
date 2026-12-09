@@ -9,7 +9,7 @@ from pathlib import Path
 
 from content import CONTACT, LANGS, T
 from content_v2 import EQUIPMENT, QUOTE, V2
-from header import controls, social_row
+from header import clinic_row, controls, social_row
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "v2"
@@ -67,7 +67,7 @@ def render(lang):
             (lab[0], f'<a href="{e(c["phone_href"])}">{e(c["phone"])}</a>'),
             (lab[1], f'<a href="{e(c["email_href"])}">{e(c["email"])}</a>'),
             social_row(lang),
-            (lab[3], e(c["location"])),
+            clinic_row(lang),
         ]
     )
 

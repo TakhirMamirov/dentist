@@ -52,6 +52,26 @@ def social(lang, cls="social"):
     )
 
 
+CLINIC_UI = {
+    "lv": {"label": "Kur pieņemu pacientus", "kind": "Klīnika", "map": "Karte"},
+    "en": {"label": "Where I see patients", "kind": "Clinic", "map": "Map"},
+    "ru": {"label": "Где я принимаю", "kind": "Клиника", "map": "Карта"},
+    "de": {"label": "Wo ich behandle", "kind": "Klinik", "map": "Karte"},
+}
+
+
+def clinic_row(lang):
+    """(label, value html) for the contact list: the clinic where she sees patients."""
+    ui, c = CLINIC_UI[lang], CONTACT
+    value = (
+        f'<span class="clinic"><span class="clinic__name">{e(ui["kind"])} {e(c["clinic"])}</span>'
+        f'<span class="clinic__addr">{e(c["clinic_address"])}</span>'
+        f'<span class="clinic__links"><a href="{e(c["clinic_href"])}" target="_blank" rel="noopener">{e(c["clinic_site"])}</a>'
+        f' · <a href="{e(c["clinic_map"])}" target="_blank" rel="noopener">{e(ui["map"])}</a></span></span>'
+    )
+    return (ui["label"], value)
+
+
 def social_row(lang):
     """(label, value html) for the contact list: Instagram and WhatsApp icons."""
     return (UI[lang]["social_label"], social(lang, "social social--contact"))
