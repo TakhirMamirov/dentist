@@ -116,7 +116,7 @@ def render(lang):
             <a class="btn btn--ghost" href="#services">{e(t["cta_services"])}</a>
           </div>
           <div class="hero__facts">
-            <div><div class="fact__num">8+</div><div class="fact__label">{e(t["fact_label"])}</div></div>
+            <div><div class="fact__num">10+</div><div class="fact__label">{e(t["fact_label"])}</div></div>
           </div>
         </div>
         <div class="hero__media">{photo(prefix, "portrait", "portrait", t["ph_portrait"], alt_main)}</div>

@@ -8,7 +8,7 @@ V2["en"] = {
     "facts": [
         ("Education", "Rīga Stradiņš University, Faculty of Dentistry, 2013"),
         ("Training", "Clinical internship in Germany"),
-        ("Experience", "8+ years of clinical practice"),
+        ("Experience", "10+ years of clinical practice"),
         ("Practice", "Rīga, Latvia"),
     ],
     "profile_label": "Profile",
@@ -28,7 +28,7 @@ V2["lv"] = {
     "facts": [
         ("Izglītība", "Rīgas Stradiņa universitāte, Zobārstniecības fakultāte, 2013"),
         ("Stažēšanās", "Klīniskā stažēšanās Vācijā"),
-        ("Pieredze", "Vairāk nekā 8 gadu klīniskā prakse"),
+        ("Pieredze", "Vairāk nekā 10 gadu klīniskā prakse"),
         ("Prakse", "Rīga, Latvija"),
     ],
     "profile_label": "Profils",
@@ -48,7 +48,7 @@ V2["ru"] = {
     "facts": [
         ("Образование", "Рижский университет имени Страдыня, факультет стоматологии, 2013"),
         ("Стажировка", "Клиническая практика в Германии"),
-        ("Опыт", "Более 8 лет клинической практики"),
+        ("Опыт", "Более 10 лет клинической практики"),
         ("Практика", "Рига, Латвия"),
     ],
     "profile_label": "Профиль",
@@ -68,7 +68,7 @@ V2["de"] = {
     "facts": [
         ("Studium", "Rīga Stradiņš Universität, Fakultät für Zahnmedizin, 2013"),
         ("Weiterbildung", "Klinisches Praktikum in Deutschland"),
-        ("Erfahrung", "Über 8 Jahre klinische Praxis"),
+        ("Erfahrung", "Über 10 Jahre klinische Praxis"),
         ("Praxis", "Riga, Lettland"),
     ],
     "profile_label": "Profil",

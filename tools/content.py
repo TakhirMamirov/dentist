@@ -18,11 +18,11 @@ T = {}
 
 T["en"] = {
     "title": "Dr. Jūlija Zamullo — Dentist",
-    "description": "Jūlija Zamullo, dentist with 8+ years of experience: comprehensive treatment, functional tooth restoration, microscope-assisted treatment and aesthetic veneers.",
+    "description": "Jūlija Zamullo, dentist with 10+ years of experience: comprehensive treatment, functional tooth restoration, microscope-assisted treatment and aesthetic veneers.",
     "skip": "Skip to content",
     "role": "Dentist",
     "nav": ["About", "Services", "Approach", "Contact"],
-    "hero_eyebrow": "Dentist · 8+ years of experience",
+    "hero_eyebrow": "Dentist · 10+ years of experience",
     "hero_title": "Careful dentistry, built to last.",
     "hero_lead": "I'm Jūlija Zamullo. I treat every patient with the full picture of their oral health in mind, and restore teeth so they look natural and work properly for years.",
     "cta_book": "Book a consultation",
@@ -33,7 +33,7 @@ T["en"] = {
     "about_eyebrow": "About",
     "about_title": "Experience, precision and honest advice",
     "about_p": [
-        "For more than eight years I have worked in clinical dentistry, focusing on treatment that solves the cause of a problem rather than only its symptoms.",
+        "For more than ten years I have worked in clinical dentistry, focusing on treatment that solves the cause of a problem rather than only its symptoms.",
         "Before any treatment I take the time to explain what I see, what the options are and what each one involves, so that you can make a calm, informed decision.",
     ],
     "about_list": [
@@ -69,11 +69,11 @@ T["en"] = {
 
 T["lv"] = {
     "title": "Dr. Jūlija Zamullo — zobārste",
-    "description": "Jūlija Zamullo, zobārste ar vairāk nekā 8 gadu pieredzi: kompleksa ārstēšana, funkcionāla zobu restaurācija, ārstēšana ar mikroskopu un estētiskie venīri.",
+    "description": "Jūlija Zamullo, zobārste ar vairāk nekā 10 gadu pieredzi: kompleksa ārstēšana, funkcionāla zobu restaurācija, ārstēšana ar mikroskopu un estētiskie venīri.",
     "skip": "Pāriet uz saturu",
     "role": "Zobārste",
     "nav": ["Par mani", "Pakalpojumi", "Pieeja", "Kontakti"],
-    "hero_eyebrow": "Zobārste · 8+ gadu pieredze",
+    "hero_eyebrow": "Zobārste · 10+ gadu pieredze",
     "hero_title": "Rūpīga zobārstniecība ar ilgstošu rezultātu.",
     "hero_lead": "Esmu Jūlija Zamullo. Katru pacientu ārstēju, redzot pilnu mutes veselības ainu, un atjaunoju zobus tā, lai tie izskatītos dabiski un kalpotu ilgus gadus.",
     "cta_book": "Pieteikties konsultācijai",
@@ -84,7 +84,7 @@ T["lv"] = {
     "about_eyebrow": "Par mani",
     "about_title": "Pieredze, precizitāte un godīgs padoms",
     "about_p": [
-        "Vairāk nekā astoņus gadus strādāju klīniskajā zobārstniecībā, koncentrējoties uz ārstēšanu, kas novērš problēmas cēloni, nevis tikai tās simptomus.",
+        "Vairāk nekā desmit gadus strādāju klīniskajā zobārstniecībā, koncentrējoties uz ārstēšanu, kas novērš problēmas cēloni, nevis tikai tās simptomus.",
         "Pirms jebkuras ārstēšanas veltu laiku, lai izskaidrotu, ko redzu, kādas ir iespējas un ko katra no tām ietver, lai jūs varētu pieņemt mierīgu un pārdomātu lēmumu.",
     ],
     "about_list": [
@@ -120,11 +120,11 @@ T["lv"] = {
 
 T["ru"] = {
     "title": "Dr. Jūlija Zamullo — врач-стоматолог",
-    "description": "Jūlija Zamullo, врач-стоматолог с опытом более 8 лет: комплексное лечение, функциональная реставрация зубов, лечение под микроскопом и эстетические виниры.",
+    "description": "Jūlija Zamullo, врач-стоматолог с опытом более 10 лет: комплексное лечение, функциональная реставрация зубов, лечение под микроскопом и эстетические виниры.",
     "skip": "Перейти к содержанию",
     "role": "Врач-стоматолог",
     "nav": ["Обо мне", "Услуги", "Подход", "Контакты"],
-    "hero_eyebrow": "Врач-стоматолог · опыт 8+ лет",
+    "hero_eyebrow": "Врач-стоматолог · опыт 10+ лет",
     "hero_title": "Бережная стоматология с долговечным результатом.",
     "hero_lead": "Я лечу каждого пациента, видя полную картину здоровья полости рта, и восстанавливаю зубы так, чтобы они выглядели естественно и служили долгие годы.",
     "cta_book": "Записаться на консультацию",
@@ -135,7 +135,7 @@ T["ru"] = {
     "about_eyebrow": "Обо мне",
     "about_title": "Опыт, точность и честный совет",
     "about_p": [
-        "Более восьми лет я работаю в клинической стоматологии и делаю акцент на лечении, которое устраняет причину проблемы, а не только её симптомы.",
+        "Более десяти лет я работаю в клинической стоматологии и делаю акцент на лечении, которое устраняет причину проблемы, а не только её симптомы.",
         "Перед началом лечения я подробно объясняю, что вижу, какие есть варианты и что включает каждый из них, чтобы вы могли спокойно принять взвешенное решение.",
     ],
     "about_list": [
@@ -171,11 +171,11 @@ T["ru"] = {
 
 T["de"] = {
     "title": "Dr. Jūlija Zamullo — Zahnärztin",
-    "description": "Jūlija Zamullo, Zahnärztin mit über 8 Jahren Erfahrung: umfassende Behandlung, funktionelle Zahnrestauration, mikroskopgestützte Behandlung und ästhetische Veneers.",
+    "description": "Jūlija Zamullo, Zahnärztin mit über 10 Jahren Erfahrung: umfassende Behandlung, funktionelle Zahnrestauration, mikroskopgestützte Behandlung und ästhetische Veneers.",
     "skip": "Zum Inhalt springen",
     "role": "Zahnärztin",
     "nav": ["Über mich", "Leistungen", "Ansatz", "Kontakt"],
-    "hero_eyebrow": "Zahnärztin · über 8 Jahre Erfahrung",
+    "hero_eyebrow": "Zahnärztin · über 10 Jahre Erfahrung",
     "hero_title": "Sorgfältige Zahnmedizin mit dauerhaftem Ergebnis.",
     "hero_lead": "Ich bin Jūlija Zamullo. Ich behandle jeden Patienten mit Blick auf die gesamte Mundgesundheit und stelle Zähne so wieder her, dass sie natürlich aussehen und über Jahre gut funktionieren.",
     "cta_book": "Beratungstermin vereinbaren",
@@ -186,7 +186,7 @@ T["de"] = {
     "about_eyebrow": "Über mich",
     "about_title": "Erfahrung, Präzision und ehrliche Beratung",
     "about_p": [
-        "Seit über acht Jahren arbeite ich in der klinischen Zahnmedizin. Mein Schwerpunkt liegt auf Behandlungen, die die Ursache eines Problems beheben und nicht nur seine Symptome.",
+        "Seit über zehn Jahren arbeite ich in der klinischen Zahnmedizin. Mein Schwerpunkt liegt auf Behandlungen, die die Ursache eines Problems beheben und nicht nur seine Symptome.",
         "Vor jeder Behandlung nehme ich mir Zeit zu erklären, was ich sehe, welche Möglichkeiten es gibt und was jede davon bedeutet, damit Sie in Ruhe eine fundierte Entscheidung treffen können.",
     ],
     "about_list": [
