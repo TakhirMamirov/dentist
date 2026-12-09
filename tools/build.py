@@ -12,7 +12,7 @@ from html import escape as e
 from pathlib import Path
 
 from content import CONTACT, LANGS, T
-from content_v2 import V2
+from content_v2 import EQUIPMENT, V2
 
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
@@ -35,7 +35,7 @@ def photo(prefix, name, shape, label, alt):
 
 
 def render(lang):
-    t, v = T[lang], V2[lang]
+    t, v, q = T[lang], V2[lang], EQUIPMENT[lang]
     prefix = "" if lang == LANGS[0] else "../"
     ids = ["about", "services", "approach", "contact"]
 
@@ -48,7 +48,14 @@ def render(lang):
         f'{" aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>'
         for l in LANGS
     )
-    nav = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in zip(ids, t["nav"]))
+    nav_items = list(zip(ids, t["nav"]))
+    nav_items.insert(2, ("equipment", q["nav"]))
+    nav = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in nav_items)
+    equipment = "".join(
+        f'<article class="device"><div class="device__type">{e(kind)}</div>'
+        f'<h3>{e(name)}</h3><p>{e(text)}</p></article>'
+        for name, kind, text in q["items"]
+    )
     about_p = "".join(f"<p>{e(p)}</p>" for p in t["about_p"])
     about_list = "".join(f"<li>{e(x)}</li>" for x in t["about_list"])
     creds = "".join(
@@ -156,7 +163,18 @@ def render(lang):
       </div>
     </section>
 
-    <section class="section section--alt" id="approach">
+    <section class="section section--alt" id="equipment">
+      <div class="wrap">
+        <div class="section__head">
+          <div class="eyebrow">{e(q["label"])}</div>
+          <h2>{e(q["title"])}</h2>
+          <p class="lead">{e(q["lead"])}</p>
+        </div>
+        <div class="devices">{equipment}</div>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
       <div class="wrap">
         <div class="section__head">
           <div class="eyebrow">{e(t["approach_eyebrow"])}</div>
@@ -166,7 +184,7 @@ def render(lang):
       </div>
     </section>
 
-    <section class="section" id="gallery">
+    <section class="section section--alt" id="gallery">
       <div class="wrap">
         <div class="section__head">
           <div class="eyebrow">{e(t["gallery_eyebrow"])}</div>
@@ -176,7 +194,7 @@ def render(lang):
       </div>
     </section>
 
-    <section class="section section--alt" id="contact">
+    <section class="section" id="contact">
       <div class="wrap contact">
         <div>
           <div class="eyebrow">{e(t["contact_eyebrow"])}</div>

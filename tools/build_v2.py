@@ -8,7 +8,7 @@ from html import escape as e
 from pathlib import Path
 
 from content import CONTACT, LANGS, T
-from content_v2 import V2
+from content_v2 import EQUIPMENT, V2
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "v2"
@@ -20,7 +20,7 @@ def sub(lang):
 
 
 def render(lang):
-    t, v = T[lang], V2[lang]
+    t, v, q = T[lang], V2[lang], EQUIPMENT[lang]
     up = "../" if lang == LANGS[0] else "../../"   # to site root (assets)
     home = "" if lang == LANGS[0] else "../"       # to v2 root
     ids = ["profile", "services", "approach", "contact"]
@@ -31,7 +31,13 @@ def render(lang):
         f'{" aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>'
         for l in LANGS
     )
-    menu = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in zip(ids, t["nav"]))
+    menu_items = list(zip(ids, t["nav"]))
+    menu_items.insert(2, ("equipment", q["nav"]))
+    menu = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in menu_items)
+    gear = "".join(
+        f'<li><div class="label">{e(kind)}</div><h3>{e(name)}</h3><p>{e(text)}</p></li>'
+        for name, kind, text in q["items"]
+    )
     facts = "".join(
         f'<div class="fact"><div class="label">{e(k)}</div><div class="fact__value">{e(val)}</div></div>'
         for k, val in v["facts"]
@@ -120,7 +126,14 @@ def render(lang):
       </div>
     </section>
 
-    <section class="section" id="approach">
+    <section class="section" id="equipment">
+      <div class="wrap split">
+        <div class="split__side"><div class="label">{e(q["label"])}</div><h2>{e(q["title"])}</h2><p class="muted gear__lead">{e(q["lead"])}</p></div>
+        <ul class="gear">{gear}</ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="approach">
       <div class="wrap">
         <div class="split">
           <div class="split__side"><div class="label">{e(t["approach_eyebrow"])}</div><h2>{e(t["approach_title"])}</h2></div>
