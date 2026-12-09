@@ -13,6 +13,7 @@ from pathlib import Path
 
 from content import CONTACT, LANGS, T
 from content_v2 import EQUIPMENT, V2
+from header import controls
 
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
@@ -50,7 +51,8 @@ def render(lang):
     )
     nav_items = list(zip(ids, t["nav"]))
     nav_items.insert(2, ("equipment", q["nav"]))
-    nav = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in nav_items)
+    nav_items.insert(4, ("gallery", t["gallery_eyebrow"]))
+    header_ctl = controls(lang, [(l, (prefix + page_dir(l)) or "./") for l in LANGS], nav_items)
     equipment = "".join(
         f'<article class="device"><div class="device__type">{e(kind)}</div>'
         f'<h3>{e(name)}</h3><p>{e(text)}</p></article>'
@@ -111,8 +113,7 @@ def render(lang):
         <img src="{prefix}assets/img/logo.svg" alt="" width="40" height="40">
         <span class="brand__name">Dr. Jūlija Zamullo<span class="brand__role">{e(t["role"])}</span></span>
       </a>
-      <nav class="nav" aria-label="Main">{nav}</nav>
-      <div class="lang">{lang_links}</div>
+      {header_ctl}
     </div>
   </header>
 
@@ -212,6 +213,7 @@ def render(lang):
       <div class="lang">{lang_links}</div>
     </div>
   </footer>
+  <script src="{prefix}assets/js/header.js" defer></script>
 </body>
 </html>
 """

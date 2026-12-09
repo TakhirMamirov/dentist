@@ -9,6 +9,7 @@ from pathlib import Path
 
 from content import CONTACT, LANGS, T
 from content_v2 import EQUIPMENT, V2
+from header import controls
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "v2"
@@ -33,7 +34,7 @@ def render(lang):
     )
     menu_items = list(zip(ids, t["nav"]))
     menu_items.insert(2, ("equipment", q["nav"]))
-    menu = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in menu_items)
+    header_ctl = controls(lang, [(l, (home + sub(l)) or "./") for l in LANGS], menu_items)
     gear = "".join(
         f'<li><div class="label">{e(kind)}</div><h3>{e(name)}</h3><p>{e(text)}</p></li>'
         for name, kind, text in q["items"]
@@ -81,8 +82,7 @@ def render(lang):
   <header class="top">
     <div class="wrap top__row">
       <a class="mark" href="{(home + sub(lang)) or './'}"><img src="{up}assets/img/logo.svg" alt="" width="28" height="28">Dr. Jūlija Zamullo</a>
-      <nav class="menu" aria-label="Main">{menu}</nav>
-      <div class="langs">{langs}</div>
+      {header_ctl}
     </div>
   </header>
 
@@ -158,6 +158,7 @@ def render(lang):
   <footer class="footer">
     <div class="wrap footer__row"><span>{e(t["footer"])}</span><div class="langs">{langs}</div></div>
   </footer>
+  <script src="{up}assets/js/header.js" defer></script>
 </body>
 </html>
 """
