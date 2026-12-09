@@ -13,7 +13,8 @@ from header import controls, social_row
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "v2"
-STRIP = ["gallery-2", "gallery-3", "gallery-4", "gallery-6"]  # work-focused photos
+# Work-focused photos; the first one spans two columns.
+STRIP = ["gallery-8", "gallery-2", "gallery-3", "gallery-4", "gallery-7", "gallery-9", "gallery-6"]
 
 
 def sub(lang):
@@ -51,8 +52,8 @@ def render(lang):
     )
     steps = "".join(f"<div><h3>{e(h)}</h3><p>{e(p)}</p></div>" for h, p in t["steps"])
     strip = "".join(
-        f'<figure class="shot"><img src="{up}assets/img/photos/{n}.jpg" alt="{e(alt)}" loading="lazy"></figure>'
-        for n in STRIP
+        f'<figure class="shot{" shot--wide" if k == 0 else ""}"><img src="{up}assets/img/photos/{n}.jpg" alt="{e(alt)}" loading="lazy"></figure>'
+        for k, n in enumerate(STRIP)
     )
     c, lab = CONTACT, t["contact_labels"]
     contact = "".join(

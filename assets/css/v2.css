@@ -185,6 +185,8 @@ p { margin: 0 0 1em; }
 /* Gallery */
 .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 48px; }
 .shot { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--bg-2); }
+.strip .shot--wide { grid-column: span 2; aspect-ratio: auto; position: relative; }
+.strip .shot--wide img { position: absolute; inset: 0; object-position: center 40%; }
 
 /* Contact */
 .contact { background: var(--deep-2); color: var(--on-deep); padding: 112px 0 96px; }

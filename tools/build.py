@@ -18,7 +18,7 @@ from header import controls, social_row
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
 SITE_URL = "https://zamullo.com"
-GALLERY_COUNT = 6
+GALLERY_COUNT = 9  # 7-9: equipment (3D CT planning, microscope, treatment unit)
 
 
 def page_dir(lang):
