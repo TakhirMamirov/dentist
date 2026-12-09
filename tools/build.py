@@ -12,6 +12,7 @@ from html import escape as e
 from pathlib import Path
 
 from content import CONTACT, LANGS, T
+from content_v2 import V2
 
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
@@ -34,7 +35,7 @@ def photo(prefix, name, shape, label, alt):
 
 
 def render(lang):
-    t = T[lang]
+    t, v = T[lang], V2[lang]
     prefix = "" if lang == LANGS[0] else "../"
     ids = ["about", "services", "approach", "contact"]
 
@@ -50,6 +51,10 @@ def render(lang):
     nav = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in zip(ids, t["nav"]))
     about_p = "".join(f"<p>{e(p)}</p>" for p in t["about_p"])
     about_list = "".join(f"<li>{e(x)}</li>" for x in t["about_list"])
+    creds = "".join(
+        f'<div class="cred"><dt>{e(k)}</dt><dd>{e(val)}</dd></div>' for k, val in v["facts"]
+    )
+    chips = "".join(f"<li>{e(x)}</li>" for x in v["expertise"])
     services = "".join(
         f'<article class="service"><div class="service__num">0{n}</div><h3>{e(h)}</h3><p>{e(p)}</p></article>'
         for n, (h, p) in enumerate(t["services"], 1)
@@ -133,6 +138,7 @@ def render(lang):
           <ul class="about__list">{about_list}</ul>
         </div>
       </div>
+      <div class="wrap"><dl class="creds">{creds}</dl></div>
     </section>
 
     <section class="section" id="services">
@@ -143,6 +149,10 @@ def render(lang):
           <p class="lead">{e(t["services_lead"])}</p>
         </div>
         <div class="services">{services}</div>
+        <div class="expertise">
+          <div class="eyebrow">{e(v["expertise_title"])}</div>
+          <ul class="chips">{chips}</ul>
+        </div>
       </div>
     </section>
 

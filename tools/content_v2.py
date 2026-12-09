@@ -1,5 +1,5 @@
-# Extra text used only by the v2 design (zamullo.com/v2/).
-# Everything else (services, approach, contacts, ...) comes from content.py.
+# Profile facts and further expertise, used by both versions (v1 and v2),
+# plus a few v2-only headings. Everything else comes from content.py.
 # Facts below are from her profile on the Natus Dental Group site (stomat.lv).
 
 V2 = {}
