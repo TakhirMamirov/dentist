@@ -15,7 +15,7 @@ from content import CONTACT, LANGS, T
 
 ROOT = Path(__file__).resolve().parent.parent
 PHOTOS = ROOT / "assets" / "img" / "photos"
-SITE_URL = "https://example.com"  # replace with the real domain once it exists
+SITE_URL = "https://zamullo.com"
 GALLERY_COUNT = 6
 
 

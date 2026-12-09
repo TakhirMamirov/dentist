@@ -20,4 +20,6 @@ Don't edit the HTML pages by hand. Change `tools/content.py`, or add photos, and
 python tools/build.py
 ```
 
-Still to fill in: contact details in `tools/content.py`, `SITE_URL` in `tools/build.py`, photos, reviews.
+Hosting: Azure Static Web Apps, deployed automatically from GitHub on every push to `main`. `staticwebapp.config.json` hides `tools/` and README from the live site.
+
+Still to add: reviews.
