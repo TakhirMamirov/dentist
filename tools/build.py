@@ -43,7 +43,7 @@ def render(lang):
     ) + f'\n  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/">'
 
     lang_links = "".join(
-        f'<a href="{prefix}{page_dir(l)}" hreflang="{l}" lang="{l}"'
+        f'<a href="{(prefix + page_dir(l)) or './'}" hreflang="{l}" lang="{l}"'
         f'{" aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>'
         for l in LANGS
     )
@@ -95,7 +95,7 @@ def render(lang):
 
   <header class="header">
     <div class="wrap header__row">
-      <a class="brand" href="{prefix}{page_dir(lang)}">
+      <a class="brand" href="{(prefix + page_dir(lang)) or './'}">
         <img src="{prefix}assets/img/logo.svg" alt="" width="40" height="40">
         <span class="brand__name">Dr. Jūlija Zamullo<span class="brand__role">{e(t["role"])}</span></span>
       </a>

@@ -1,0 +1,162 @@
+"""Builds the v2 design under v2/ from tools/content.py + tools/content_v2.py.
+
+Run:  python tools/build_v2.py
+Output: v2/index.html (first language) and v2/<lang>/index.html for the others.
+v2 is a design for review: its pages carry noindex so search engines keep using v1.
+"""
+from html import escape as e
+from pathlib import Path
+
+from content import CONTACT, LANGS, T
+from content_v2 import V2
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "v2"
+STRIP = ["gallery-2", "gallery-3", "gallery-4", "gallery-6"]  # work-focused photos
+
+
+def sub(lang):
+    return "" if lang == LANGS[0] else f"{lang}/"
+
+
+def render(lang):
+    t, v = T[lang], V2[lang]
+    up = "../" if lang == LANGS[0] else "../../"   # to site root (assets)
+    home = "" if lang == LANGS[0] else "../"       # to v2 root
+    ids = ["profile", "services", "approach", "contact"]
+    alt = f"Dr. Jūlija Zamullo — {t['role']}"
+
+    langs = "".join(
+        f'<a href="{(home + sub(l)) or './'}" hreflang="{l}" lang="{l}"'
+        f'{" aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>'
+        for l in LANGS
+    )
+    menu = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in zip(ids, t["nav"]))
+    facts = "".join(
+        f'<div class="fact"><div class="label">{e(k)}</div><div class="fact__value">{e(val)}</div></div>'
+        for k, val in v["facts"]
+    )
+    about = "".join(f'<p class="muted">{e(p)}</p>' for p in t["about_p"])
+    chips = "".join(f"<li>{e(x)}</li>" for x in v["expertise"])
+    rows = "".join(
+        f'<li><span class="rows__n">0{n}</span><h3>{e(h)}</h3><p>{e(p)}</p></li>'
+        for n, (h, p) in enumerate(t["services"], 1)
+    )
+    steps = "".join(f"<div><h3>{e(h)}</h3><p>{e(p)}</p></div>" for h, p in t["steps"])
+    strip = "".join(
+        f'<figure class="shot"><img src="{up}assets/img/photos/{n}.jpg" alt="{e(alt)}" loading="lazy"></figure>'
+        for n in STRIP
+    )
+    c, lab = CONTACT, t["contact_labels"]
+    contact = "".join(
+        f"<li><span>{e(k)}</span><span>{val}</span></li>"
+        for k, val in [
+            (lab[0], f'<a href="{e(c["phone_href"])}">{e(c["phone"])}</a>'),
+            (lab[1], f'<a href="{e(c["email_href"])}">{e(c["email"])}</a>'),
+            (lab[2], f'<a href="{e(c["instagram_href"])}" rel="noopener">{e(c["instagram"])}</a>'),
+            (lab[3], e(c["location"])),
+        ]
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{e(t["title"])}</title>
+  <meta name="description" content="{e(t["description"])}">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="{up}assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{up}assets/css/v2.css">
+</head>
+<body>
+  <a class="skip" href="#main">{e(t["skip"])}</a>
+
+  <header class="top">
+    <div class="wrap top__row">
+      <a class="mark" href="{(home + sub(lang)) or './'}"><img src="{up}assets/img/logo.svg" alt="" width="28" height="28">Dr. Jūlija Zamullo</a>
+      <nav class="menu" aria-label="Main">{menu}</nav>
+      <div class="langs">{langs}</div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <div class="label hero__role">{e(t["hero_eyebrow"])}</div>
+          <h1>Dr. Jūlija Zamullo</h1>
+          <p class="hero__lead">{e(t["hero_title"])}</p>
+          <div class="hero__cta">
+            <a class="btn" href="#contact">{e(t["cta_book"])}</a>
+            <a class="link" href="#services">{e(t["cta_services"])}</a>
+          </div>
+        </div>
+        <figure class="hero__photo"><img src="{up}assets/img/photos/portrait.jpg" alt="{e(alt)}" fetchpriority="high"></figure>
+      </div>
+    </section>
+
+    <div class="facts"><div class="wrap facts__row">{facts}</div></div>
+
+    <section class="section" id="profile">
+      <div class="wrap split">
+        <div class="split__side"><div class="label">{e(v["profile_label"])}</div><h2>{e(v["profile_title"])}</h2></div>
+        <div class="profile">
+          <div>
+            <h3>{e(t["about_title"])}</h3>
+            <div class="subhead">{about}</div>
+            <div class="label subhead">{e(v["expertise_title"])}</div>
+            <ul class="chips">{chips}</ul>
+          </div>
+          <figure class="shot"><img src="{up}assets/img/photos/about.jpg" alt="{e(alt)}" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="services">
+      <div class="wrap split">
+        <div class="split__side"><div class="label">{e(t["services_eyebrow"])}</div><h2>{e(t["services_title"])}</h2></div>
+        <ul class="rows">{rows}</ul>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="wrap">
+        <div class="split">
+          <div class="split__side"><div class="label">{e(t["approach_eyebrow"])}</div><h2>{e(t["approach_title"])}</h2></div>
+          <div class="steps">{steps}</div>
+        </div>
+        <div class="strip">{strip}</div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" id="contact">
+    <div class="wrap split">
+      <div>
+        <div class="label">{e(t["contact_eyebrow"])}</div>
+        <h2>{e(t["contact_title"])}</h2>
+        <p class="contact__lead">{e(t["contact_lead"])}</p>
+      </div>
+      <ul class="contact__list">{contact}</ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer__row"><span>{e(t["footer"])}</span><div class="langs">{langs}</div></div>
+  </footer>
+</body>
+</html>
+"""
+
+
+def main():
+    for lang in LANGS:
+        out = OUT / sub(lang) / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(render(lang), encoding="utf-8")
+        print("wrote", out.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()
