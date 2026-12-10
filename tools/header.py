@@ -71,6 +71,20 @@ def clinic_row(lang):
     return (ui["label"], value)
 
 
+# Cloudflare Web Analytics (cookie-free, no IPs stored). Paste the site
+# token from dash.cloudflare.com > Web Analytics; empty = no script.
+CF_BEACON_TOKEN = "e5565602a4ca450eadf79d3f6272f5ab"
+
+
+def analytics():
+    if not CF_BEACON_TOKEN:
+        return ""
+    return (
+        '\n  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
+        f"data-cf-beacon='{{\"token\": \"{CF_BEACON_TOKEN}\"}}'></script>"
+    )
+
+
 def social_row(lang):
     """(label, value html) for the contact list: Instagram and WhatsApp icons."""
     return (UI[lang]["social_label"], social(lang, "social social--contact"))
